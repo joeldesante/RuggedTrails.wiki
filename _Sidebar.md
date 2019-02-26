@@ -1,1 +1,3 @@
-Sidebar
+**Commonly Used Resources**
+* Installation
+* FAQ
