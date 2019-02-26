@@ -1,0 +1,1 @@
+Copyright (c) Joel DeSante and Rugged Trails Contributors, 2019.  All Rights Reserved.
