@@ -1,1 +1,4 @@
-Welcome to the RuggedTrails wiki!
+What's in the RuggedTrails wiki?
+
+**Table of Contents:**
+* nil
