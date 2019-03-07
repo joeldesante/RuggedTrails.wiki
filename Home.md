@@ -1,4 +1,13 @@
-# What's in the RuggedTrails wiki?
+## Hello
+Welcome to the RuggedTrails Wiki. Here you can learn about every little feature, quirk, and thing about the plugin.
 
-**Table of Contents:**
-* nil
+### Getting Started
+*Installing RuggedTrails
+*Basic Configuration
+*Customize your trail with Degradation Relationships.
+
+### How does the plugin work?
+*How a block becomes a trail.
+*Whats up with mud?
+
+[fin]
