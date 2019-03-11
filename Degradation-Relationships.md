@@ -39,7 +39,7 @@ This is the default degradation path (as of v0.4 you can only have the default d
 Basically, under the word `default_path:` you will see a list of block names. Each block that is listed is now "changeable" (This does not include the block names prefixed by a dash under the main blocks). If a player steps onto a changeable block, the plugin will randomly select an item in that blocks sub-list.
 
 Here is an example:
-```ymal
+```yaml
 default_path:
   GRASS_BLOCK:
     - GOLD_BLOCK
