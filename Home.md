@@ -1,4 +1,3 @@
-## Hello
 Welcome to the RuggedTrails Wiki. Here you can learn about every little feature, quirk, and things about the plugin.
 
 ### Getting Started
