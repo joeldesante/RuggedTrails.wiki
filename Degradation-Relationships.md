@@ -4,7 +4,7 @@ Degradation relationships allow server owners to decide which blocks turn into o
 This means that if you are not satisfied with the default trail [degradation path](https://github.com/JoelDesante/RuggedTrails/wiki/Degradation-Paths/), you can change it at will.
 
 ## How do I make a degradation relationship?
-Well it depends what version of the plugin you are using.
+Well, it depends on what version of the plugin you are using.
 
 ***
 
@@ -14,7 +14,7 @@ Degradation Paths/Relationships are not available in these versions.
 ***
 
 ### Version 0.4.x+ (Cobblestone)
-In your config you may notice a block of YML that looks a bit like this...
+In your config, you may notice a block of YML that looks a bit like this...
 
 ```yaml
 default_path:
@@ -34,9 +34,9 @@ default_path:
     - DIRT
 ```
 
-This is the default degradtion path (as of v0.4 you can only have the default degradtion path). What's great about this path is that you can now change which blocks turn into other blocks. The basic concept is simple...
+This is the default degradation path (as of v0.4 you can only have the default degradation path). What's great about this path is that you can now change which blocks turn into other blocks. The basic concept is simple...
 
-Basically, under the word `default_path:` you will see a list of block names. Each block that is listed is now "changable" (This does not include the block names prefixed by a dash under the main blocks). If a player steps onto a changable block, the plugin will randomly select an item in that blocks sub-list.
+Basically, under the word `default_path:` you will see a list of block names. Each block that is listed is now "changeable" (This does not include the block names prefixed by a dash under the main blocks). If a player steps onto a changeable block, the plugin will randomly select an item in that blocks sub-list.
 
 Here is an example:
 ```ymal
