@@ -6,8 +6,44 @@ This means that if you are not satisfied with the default trail [degradation pat
 ## How do I make a degradation relationship?
 Well it depends what version of the plugin you are using.
 
+***
+
 ### Version 0.3.0 or below
 Degradation Paths/Relationships are not available in these versions.
 
-### Version 0.4.x (Cobblestone)
-To be programmed.
+***
+
+### Version 0.4.x+ (Cobblestone)
+In your config you may notice a block of YML that looks a bit like this...
+
+```yaml
+default_path:
+  STONE:
+    - COBBLESTONE
+  ANDESITE:
+    - COARSE_DIRT
+  DIORITE:
+    - COARSE_DIRT
+  GRANITE:
+    - COARSE_DIRT
+  GRASS_BLOCK:
+    - COARSE_DIRT
+  COBBLESTONE:
+    - COARSE_DIRT
+  COARSE_DIRT:
+    - DIRT
+```
+
+This is the default degradtion path (as of v0.4 you can only have the default degradtion path). What's great about this path is that you can now change which blocks turn into other blocks. The basic concept is simple...
+
+Basically, under the word `default_path:` you will see a list of block names. Each block that is listed is now "changable" (This does not include the block names prefixed by a dash under the main blocks). If a player steps onto a changable block, the plugin will randomly select an item in that blocks sub-list.
+
+Here is an example:
+```ymal
+default_path:
+  GRASS_BLOCK:
+    - GOLD_BLOCK
+    - DIAMOND_BLOCK
+    - COAL_BLOCK
+```
+In this example, if a player steps onto a grass block the plugin will randomly select a block from the three that are listed below it.
