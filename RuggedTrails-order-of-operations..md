@@ -18,13 +18,10 @@ Next, you have secondary materials. If a player steps on to a top-level material
 ***
 
 Here is an example of a potential custom degradation path:
+```yaml
+default_path:
+  GRASS_BLOCK:
+    - COARSE_DIRT
+  STONE:
+    - COBBLESTONE
 ```
-main_path:
-     - DIAMOND_BLOCK, DIAMOND_ORE
-     - GOLD_BLOCK, GOLD_ORE
-     - IRON_BLOCK
-     - STONE
-     - WOOD
-```
-
-_It should be noted that custom degradation paths are not yet implemented. This example is subject to change._
