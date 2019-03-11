@@ -47,3 +47,5 @@ default_path:
     - COAL_BLOCK
 ```
 In this example, if a player steps onto a grass block the plugin will randomly select a block from the three that are listed below it.
+
+The names of the blocks are very specific, for instance, if you write GRASS instead of GRASS_BLOCK the plugin will target the plant block instead of what you would normally of as a grass block. For a list of the exact names of each block that is available, [check out this website.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
